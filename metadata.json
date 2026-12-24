@@ -1,0 +1,6 @@
+{
+  "name": "Estudio Navideño",
+  "description": "Aplicación para colocar fotos en marcos navideños con ajuste de encuadre, filtros y descarga en alta resolución.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
